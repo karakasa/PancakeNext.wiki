@@ -1,6 +1,6 @@
 # Key topic
 
 * [[Starter Guide of Porting to GH2]]
-* [[Walkthrough of GH2's new data model]]
+* [[Walkthrough of GH2's New Data Model]]
 * [[Terminology Mapping]]
-* [[Make use of new features]]
+* [[Make Use of New Features]]
