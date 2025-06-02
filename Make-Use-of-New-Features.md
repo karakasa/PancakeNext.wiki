@@ -7,3 +7,6 @@
 ## Custom operators
 
 ## Custom converters & Type assistants
+
+## Function object
+TBD
