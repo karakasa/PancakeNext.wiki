@@ -14,7 +14,7 @@
 # Topic specific concepts
 ## Goo and Data
 
-For a systematic walkthrough, refer to [Walkthrough of GH2's new data model].
+For a systematic walkthrough, refer to [[Walkthrough of GH2's new data model]].
 
 | GH1 | GH2 |Remark|
 |---|---|---|
