@@ -64,7 +64,7 @@ For a systematic walkthrough, refer to XXX.
 |SetDataList()|SetTwig|
 |SetDataTree()|SetTree|
 |DisableGapLogic()||If your plugin relies on this, you need to handle the behavior manually.|
-|Iteration||
+|Iteration|Iterations|
 
 ## Parameter
 | GH1 | GH2 |Remark|
