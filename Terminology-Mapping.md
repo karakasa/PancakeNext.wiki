@@ -73,7 +73,7 @@ For a systematic walkthrough, refer to XXX.
 |GH_DataAccess|Access|`item` to `Item`, `list` to `Twig`, `tree` to `Tree`
 |PreferredCast (from string)|TryParseTypedValue|
 |Param_Integer.AddNamedValue()|Presets.Add()|All parameter types can have presets. Use <kbd>Presets Picker</kbd> component to choose one. Each parameter may have different presets.|
-|GH_PersistentParam<>|||All params are persistent now
+|GH_PersistentParam<>||All params are persistent now|
 |GH_PersistentParam<>.SetPersistentData()|Parameter<>.Set()|
 |GH_PersistentGeometryParam<>|_BakeAwareParameter<>?_|They are quite different
 |IGH_GeometricGoo||Recommends to get data as Pears and processes them accordingly or use built-in helper method to manipulate them.
