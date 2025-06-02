@@ -41,6 +41,7 @@ For a systematic walkthrough, refer to XXX.
 |OnPingDocument()|Document|
 |ExpireSolution()|Document.Solution.DelayedExpire(this)|
 |ClearData()|State.Expire()|
+|AddRuntimeMessage()|IDataAccess.AddRemark() / AddWarning() / AddError()|
 |SolveInstance|Process|
 |RegisterInputParams|AddInputs|`GH_InputParamManager` to `InputAdder`
 |RegisterOutputParams|AddOutputs|`GH_OutputParamManager` to `OutputAdder`
@@ -56,7 +57,6 @@ For a systematic walkthrough, refer to XXX.
 | GH1 | GH2 |Remark|
 |---|---|---|
 |IGH_DataAccess|IDataAccess|
-|GH_Component.AddRuntimeMessage()|AddRemark / AddWarning / AddError|
 |GetData()|GetItem / GetPear<> / GetIPear|
 |GetDataList()|GetITwig / GetTwig<>|
 |GetDataTree()|GetTree / GetITree|
@@ -64,6 +64,7 @@ For a systematic walkthrough, refer to XXX.
 |SetDataList()|SetTwig|
 |SetDataTree()|SetTree|
 |DisableGapLogic()||If your plugin relies on this, you need to handle the behavior manually.|
+|Iteration||
 
 ## Parameter
 | GH1 | GH2 |Remark|
@@ -91,3 +92,4 @@ For a systematic walkthrough, refer to XXX.
 | GH1 | GH2 |Remark|
 |---|---|---|
 |IGH_UpgradeObject|IUpgradeGh1Component / IUpgradeGh1Object / IUpgradeGh1Parameter|
+|GH_Document.RequestAbortSolution()|Solution.Cancelled()|
